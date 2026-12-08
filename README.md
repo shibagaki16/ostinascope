@@ -1,4 +1,10 @@
-# Ostinascope — prototype
+<!-- shibagaki16:header -->
+<img src="icons/favicon.svg" width="48" height="48" alt="">
+
+# Ostinascope
+
+[`shibagaki16.jp/works/ostinascope/`](https://shibagaki16.jp/works/ostinascope/)
+<!-- /shibagaki16:header -->
 
 > 身の回りの視覚的リズムを、繰り返しのパターンの中から発見する。
 

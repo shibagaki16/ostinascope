@@ -8,13 +8,17 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <title>Ostinascope</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23F2C200'/%3E%3Cpath d='M3 5h10M2 8h12M3 11h10' stroke='%23141414' stroke-width='1.6'/%3E%3C/svg%3E">
   <meta name="description" content="カメラに映った繰り返しパターンを見つけて、ループとして鳴らす。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <!-- not render-blocking: on a slow or offline network the app must still start at once -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="src/style.css">
+  <!-- shibagaki16:icon -->
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <!-- /shibagaki16:icon -->
 </head>
 <body>
   <canvas id="view" aria-label="カメラ映像と検出結果"></canvas>
@@ -108,5 +112,16 @@
   </aside>
 
   <script type="module" src="src/main.js"></script>
+  <!-- shibagaki16:path -->
+  <style>
+  .shibagaki16-path { position: fixed; bottom: 8px; left: 10px; z-index: 2147483000; display: flex; align-items: center; gap: 6px; max-width: calc(100vw - 20px);
+    font: 11px/1.5 ui-monospace, "SF Mono", Menlo, Consolas, monospace; letter-spacing: 0.01em; color: #8a8780; opacity: 0.85; text-decoration: none;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: opacity 0.4s; }
+  .shibagaki16-path:hover, .shibagaki16-path:focus-visible { opacity: 1; }
+  .shibagaki16-path i { flex: none; width: 7px; height: 7px; background: #96C3CF; }
+  @media print { .shibagaki16-path { display: none; } }
+  </style>
+  <a class="shibagaki16-path" href="https://shibagaki16.jp/works/ostinascope/"><i aria-hidden="true"></i>shibagaki16.jp/works/ostinascope/</a>
+  <!-- /shibagaki16:path -->
 </body>
 </html>
