@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <!-- 黄色の円に、繰り返しの 3 本の線（もとのファビコンから） -->
-  <circle cx="19" cy="19.5" r="9.5" fill="#F2C200"/>
-  <path d="M12 15.5h14M10.5 19.5h17M12 23.5h14" stroke="#141414" stroke-width="2"/>
-</svg>

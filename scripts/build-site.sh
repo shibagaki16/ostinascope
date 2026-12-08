@@ -1,6 +1,6 @@
 #!/bin/sh
 # Assemble the published site in _site/: only what the app needs
-# (index.html, sw.js, src/, poster/, icons/), stamped with the commit it was built
+# (index.html, sw.js, src/, poster/, favicons/), stamped with the commit it was built
 # from — src/app/build.js and version.json, which the app shows and checks
 # to offer an update when a newer one is out.
 #
@@ -15,7 +15,7 @@ time=$(date -u +%Y-%m-%dT%H:%M:%SZ)
 
 rm -rf _site
 mkdir -p _site
-cp -R index.html sw.js src poster icons _site/
+cp -R index.html sw.js src poster favicons _site/
 rm -f _site/poster/*.bak
 find _site -name .DS_Store -delete
 printf "// written by scripts/build-site.sh\nexport const BUILD = { commit: '%s', time: '%s' };\n" "$commit" "$time" > _site/src/app/build.js

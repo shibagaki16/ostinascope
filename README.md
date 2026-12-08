@@ -1,5 +1,5 @@
 <!-- shibagaki16:header -->
-<img src="icons/favicon.svg" width="48" height="48" alt="">
+<img src="favicons/favicon.svg" width="48" height="48" alt="">
 
 # Ostinascope
 
