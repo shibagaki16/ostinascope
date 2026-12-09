@@ -74,6 +74,7 @@ src/                    アプリ本体（ブラウザでそのまま動く ES M
     poster.js           紙面の描画（要素の種類・項目・描き方）
     qr.js               QR コード（外部のライブラリなし）
 poster/poster.json      デモポスターの紙面データ（配色と要素の並び）
+favicons/               アイコン（favicon・ホーム画面のアイコン。公開に含める）
 tools/poster-editor/    ポスター編集ツール（アプリからは独立。消してもアプリは動く）
 test/                   テスト（合成画像による検出、追跡・マッピング・ポスターデータ）
 bench/                  評価ツール。写真や結果は bench/data/ に置き、git 管理外
@@ -84,7 +85,7 @@ docs/                   仕組み・公開・改善の記録・まだ確かめ�
 .github/workflows/      テストと、前の URL（GitHub Pages）から新しい URL への案内
 ```
 
-公開するのは `index.html`・`sw.js`・`src/`・`poster/` の 4 つだけ。公開先の URL（ポスターの QR コードが指す先）を変えないよう、この 4 つは最上位に置いている。
+公開するのは `index.html`・`sw.js`・`src/`・`poster/`・`favicons/` の 5 つだけ。公開先の URL（ポスターの QR コードが指す先）を変えないよう、この 5 つは最上位に置いている。
 
 ---
 

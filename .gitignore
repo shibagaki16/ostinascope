@@ -3,7 +3,7 @@
 .AppleDouble
 .LSOverride
 ._*
-Icon?
+Icon[^a-zA-Z0-9]
 *.icloud
 
 # Editors
